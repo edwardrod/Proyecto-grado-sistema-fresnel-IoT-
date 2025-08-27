@@ -1,0 +1,41 @@
+.inicio-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 2rem;
+  background-color: #e5e5e5;
+  min-height: 100vh;
+  gap: 2rem;
+}
+
+.texto {
+  flex: 1;
+  font-size: 1.1rem;
+}
+
+.texto h1 {
+  color: #b30000;
+  margin-bottom: 1rem;
+}
+
+.imagen {
+  flex: 1;
+  text-align: center;
+}
+
+.img-fresnel {
+  width: 60%;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .inicio-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imagen {
+    margin-top: 2rem;
+  }
+}
